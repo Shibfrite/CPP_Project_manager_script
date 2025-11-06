@@ -1,0 +1,9 @@
+#include"{{CLASS}}.{{EXTENSION}}"
+
+{{CLASS}}::{{CLASS}}()
+{
+}
+
+{{CLASS}}::~{{CLASS}}()
+{
+}
