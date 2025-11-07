@@ -5,6 +5,12 @@ class {{CLASS}}
 {
 	private:
 	public:
+		//constructor
 		{{CLASS}}();
+		//copy constructor
+		{{CLASS}}(const {{CLASS}}& other);
+		//copy assignement operator
+		{{CLASS}}& operator=(const {{CLASS}}& other);
+		//destructor
 		~{{CLASS}}();
 };

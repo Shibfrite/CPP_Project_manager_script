@@ -4,6 +4,14 @@
 {
 }
 
+{{{CLASS}}::{CLASS}}(const {{CLASS}}& other)
+{
+}
+
+{{CLASS}}::{{CLASS}}& operator=(const {{CLASS}}& other)
+{
+}
+
 {{CLASS}}::~{{CLASS}}()
 {
 }

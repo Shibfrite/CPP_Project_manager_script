@@ -14,7 +14,7 @@ USE="./script.sh language project_name classes"
 SRC_DIR="$2/sources"
 INC_DIR="$2/includes"
 CLASS_FILES=("${@:3}")
-SCRIPT_DIR="$HOME/local_bin/PMS"
+SCRIPT_DIR="$HOME/bin/PMS"
 
 print_use(){
     echo "$1"
@@ -37,10 +37,12 @@ fi
 if [[ -e "$2" ]]; then
 	echo "Folder \"" $2 "\" already exists"
 	echo "Do you wish to override this file? (Y/n)"
-	read user_input
-	if [[ "$user_input" == "n" && "$user_input" != "Y" ]]; then
+	read -n1 user_input
+	if [[ "$user_input" == "n"]]; then
 		echo "aborted"
 		exit 1
+	elif [[ "$user_input" == "Y" ]]; then
+		rm -r $2
 	fi
 fi
 
