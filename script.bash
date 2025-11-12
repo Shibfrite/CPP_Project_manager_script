@@ -38,7 +38,7 @@ if [[ -e "$2" ]]; then
 	echo "Folder \"" $2 "\" already exists"
 	echo "Do you wish to override this file? (Y/n)"
 	read -n1 user_input
-	if [[ "$user_input" == "n"]]; then
+	if [[ "$user_input" == "n" ]]; then
 		echo "aborted"
 		exit 1
 	elif [[ "$user_input" == "Y" ]]; then
@@ -75,7 +75,6 @@ fi
 #only works for cpp for now
 for class in "${CLASS_FILES[@]}"; do
 	sed -e "s/{{CLASS}}/$class/g" \
-		-e "s/{{EXTENSION}}/${EXTENSION[1]}/g" \
 		$SCRIPT_DIR/cpp.template > "${SRC_DIR}/$class.${EXTENSION[0]}"
 	sed -e "s/{{CLASS}}/$class/g" \
 		$SCRIPT_DIR/hpp.template > "${INC_DIR}/$class.${EXTENSION[1]}"

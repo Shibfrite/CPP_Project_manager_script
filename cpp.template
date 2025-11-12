@@ -1,10 +1,11 @@
-#include"{{CLASS}}.{{EXTENSION}}"
+#include "{{CLASS}}.hpp"
+#include "utils.hpp"
 
 {{CLASS}}::{{CLASS}}()
 {
 }
 
-{{{CLASS}}::{CLASS}}(const {{CLASS}}& other)
+{{CLASS}}::{{CLASS}}(const {{CLASS}}& other)
 {
 }
 
