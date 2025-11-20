@@ -68,6 +68,10 @@ sed -e "s/{{PROJECT_NAME}}/$2/g" \
     -e "s/{{EXTENSION}}/${EXTENSION[0]}/g" \
     $SCRIPT_DIR/makefile.template > "$2/Makefile"
 
+cp $SCRIPT_DIR/support.cpp.template $SRC_DIR/support.cpp
+cp $SCRIPT_DIR/support.hpp.template $INC_DIR/support.hpp
+cp $SCRIPT_DIR/main.template $SRC_DIR/main.cpp
+
 if [[ "$1" != "cpp" ]]; then
 	exit 0
 fi

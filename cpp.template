@@ -1,18 +1,19 @@
 #include "{{CLASS}}.hpp"
-#include "utils.hpp"
+#include "support.hpp"
 
-{{CLASS}}::{{CLASS}}()
-{
+//constructor
+{{CLASS}}::{{CLASS}}(void){
 }
 
-{{CLASS}}::{{CLASS}}(const {{CLASS}}& other)
-{
+//copy constructor
+{{CLASS}}::{{CLASS}}(const {{CLASS}}& other){
 }
 
-{{CLASS}}::{{CLASS}}& operator=(const {{CLASS}}& other)
-{
+//operator
+//copy operator
+{{CLASS}}& {{CLASS}}::operator=(const {{CLASS}}& other){
 }
 
-{{CLASS}}::~{{CLASS}}()
-{
+//destructor
+{{CLASS}}::~{{CLASS}}(void){
 }

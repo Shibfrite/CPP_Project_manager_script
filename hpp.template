@@ -1,16 +1,24 @@
-pragma once
-#include<iostream>
+//Header-protection
+#pragma once
 
+//Headers
+#include<iostream>
+#include<string>
+
+//Defines
+
+//Class
 class {{CLASS}}
 {
 	private:
 	public:
-		//constructor
-		{{CLASS}}();
-		//copy constructor
+	//constructor
+		{{CLASS}}(void);
+	//copy constructor
 		{{CLASS}}(const {{CLASS}}& other);
-		//copy assignement operator
+	//copy assignement operator
 		{{CLASS}}& operator=(const {{CLASS}}& other);
-		//destructor
-		~{{CLASS}}();
+	//destructor
+		~{{CLASS}}(void);
+	//methods
 };

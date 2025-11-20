@@ -5,7 +5,7 @@ MAKEFILE="./Makefile"
 TARGET_LINE="^SRC_FILES[[:space:]]*:="
 
 monitor() {
-  for file in "$FOLDER"/*.cpp; do
+  for file in "$FOLDER"/*.{c,cpp}; do
 	[ -e "$file" ] || continue
 	fname=$(basename "$file")
     if ! grep -q "$fname" "$MAKEFILE"; then
